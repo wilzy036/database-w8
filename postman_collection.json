@@ -1,0 +1,44 @@
+{
+  "info": {
+    "name": "FastAPI Students-Courses",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "List Students",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/students"
+      }
+    },
+    {
+      "name": "Create Student",
+      "request": {
+        "method": "POST",
+        "url": "{{base_url}}/students",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"first_name\": \"John\", \"last_name\": \"Doe\", \"email\": \"john@example.com\"}"
+        }
+      }
+    },
+    {
+      "name": "List Courses",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/courses"
+      }
+    },
+    {
+      "name": "Create Course",
+      "request": {
+        "method": "POST",
+        "url": "{{base_url}}/courses",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\": \"Math 101\", \"description\": \"Intro to Math\"}"
+        }
+      }
+    }
+  ]
+}
